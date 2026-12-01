@@ -1,0 +1,3 @@
+Se crea la clase Corredor, que contiene un nombre y un tiempo en segundos, e implementa la interfaz Comparable<Corredor> para definir cómo se ordenan sus objetos mediante el método compareTo().
+Se utiliza Double.compare() para ordenar los corredores por tiempo, tanto de menor a mayor como de mayor a menor. También se utiliza String.compareTo() para ordenarlos alfabéticamente por nombre.
+En MainComparable se crea un array con cinco corredores y se ordena mediante Arrays.sort(). Finalmente, se muestra el contenido del array utilizando Arrays.toString(), que permite visualizar los objetos gracias a la implementación de toString() en la clase Corredor.
