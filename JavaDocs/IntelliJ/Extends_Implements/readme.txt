@@ -1,0 +1,4 @@
+Se crea la clase abstracta Deportista, que contiene el nombre y define el método abstracto calcularPuntuacion(). También se crea la interfaz Exportable, que establece el método exportar().
+Se implementan dos clases que heredan de Deportista: Futbolista, que implementa Comparable y Exportable, y Ciclista, que implementa Exportable. Cada una calcula su puntuación según sus propios atributos y permite exportar el nombre y la puntuación separados por un punto y coma.
+En Futbolista se utiliza Integer.compare() para ordenar los jugadores de mayor a menor número de goles. También se sobrescribe toString() para mostrar los objetos de forma legible.
+En MainDeportista se crea un array de futbolistas, se ordena con Arrays.sort() y se muestra con Arrays.toString(). Por último, se crea un array de tipo Exportable que mezcla futbolistas y ciclistas, demostrando cómo se pueden utilizar objetos de distintas clases mediante una misma interfaz.
