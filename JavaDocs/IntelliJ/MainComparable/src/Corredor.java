@@ -38,6 +38,6 @@ public class Corredor implements Comparable<Corredor>{
         return "Corredor{" +
                 "nombre='" + nombre + '\'' +
                 ", tiempoSegundos=" + tiempoSegundos +
-                '}';
+                "}\n";
     }
 }
