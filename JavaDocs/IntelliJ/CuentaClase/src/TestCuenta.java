@@ -10,6 +10,7 @@ public class TestCuenta {
         System.out.println();
         miCuentaBanca.mostrarInformacion();
         miCuentaBanca.retirar(1200);
+        miCuentaBanca.retirar(400);
         System.out.println();
         unaCuenta.mostrarInformacion();
         try{
