@@ -10,7 +10,11 @@ public class TestCuenta {
         System.out.println();
         miCuentaBanca.mostrarInformacion();
         miCuentaBanca.retirar(1200);
-        miCuentaBanca.retirar(400);
+        try {
+            miCuentaBanca.retirar(400);
+        } catch (Exception e) {
+            System.out.println("Error: " + e.getMessage());
+        }
         System.out.println();
         unaCuenta.mostrarInformacion();
         try{
