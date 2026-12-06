@@ -28,6 +28,16 @@ public class TestInstrumento {
             System.out.println();
         }
 
+        System.out.println();
+        Instrumento instGuitarra = new Guitarra("Fender", "Eléctrica");
+
+        try {
+            // Intentamos hacer casting directo a Bateria (fallo en ejecución)
+            Bateria batError = (Bateria) instGuitarra;
+        } catch (ClassCastException e) {
+            System.out.println("Error de casting capturado: " + e.getMessage());
+        }
+
     }
 
     public static void presentar(Instrumento i) {
